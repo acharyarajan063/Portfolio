@@ -1,0 +1,21 @@
+# Netlify Configuration
+# For deployment on Netlify, simply upload this folder
+
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/*"
+  to = "index.html"
+  status = 200
+
+# Cache settings
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Cache-Control = "max-age=3600"
+
+[[headers]]
+  for = "/image/*"
+  [headers.values]
+    Cache-Control = "max-age=31536000, immutable"

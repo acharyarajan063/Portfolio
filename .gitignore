@@ -1,0 +1,29 @@
+# Git ignore file for portfolio
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Build files
+dist/
+build/
+*.log
+
+# Node modules (if using Node.js build)
+node_modules/
+package-lock.json
+
+# Environment variables
+.env
+.env.local
+
+# Temporary files
+*.tmp
+.cache

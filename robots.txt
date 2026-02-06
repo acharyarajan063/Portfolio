@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+Allow: /image/
+Allow: /sitemap.xml
+
+Disallow: /node_modules/
+Disallow: /.git/
+Disallow: /.*
+
+Sitemap: https://your-domain.com/sitemap.xml
+
+# Crawl-delay in seconds (for polite crawling)
+Crawl-delay: 5
